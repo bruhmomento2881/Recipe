@@ -1,0 +1,29 @@
+# Виртуальные окружения
+.venv/
+venv/
+
+# Временные файлы Python
+__pycache__/
+*.py[cod]
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+.vscode/
+
+# История переписки приложения
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Промежуточные результаты обучения
+recipe-training/
+checkpoint-*/
+
+# Кэш моделей
+.cache/
+
+# Логи
+*.log
